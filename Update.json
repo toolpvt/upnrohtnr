@@ -1,0 +1,11 @@
+{
+  "Version": "1.0",
+  "Notification": "Fix lỗi không tự auto login khi bị mất kết nối",
+  "Update": [
+    {
+      "Name": "TOOLPVT.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnrohtnr/main/TOOLPVT.exe",
+      "Path": "\\"
+    }
+  ]
+}
