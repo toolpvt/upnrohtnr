@@ -1,6 +1,6 @@
 {
   "Version": "1.0",
-  "Notification": "Fix lỗi không tự auto login khi bị mất kết nối",
+  "Notification": "Fix giao dịch tool gom",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
